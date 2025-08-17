@@ -1,0 +1,11 @@
+# Ignore build artifacts
+/target/
+
+# Backup files
+**/*.rs.bk
+
+# Logs
+*.log
+
+# Misc
+.DS_Store
